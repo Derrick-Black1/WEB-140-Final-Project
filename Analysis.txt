@@ -1,0 +1,24 @@
+DevTools analysis:
+
+The first thing I am looking for in this analysis is if our website's performance is not terrible. The console is telling me that on refresh the site is loading in about 60ms which is not bad at all.
+While the site loads pretty fast there are some files that fail to load as they have not been added to the site yet.
+These files are image files. I added two images to the site but have not had time to add the other three just yet.
+The next thing I am looking for is our site's how much memory our site is using when it's just open vs when you're switching pages. From what I saw the ram useage doesn't change much at all. The site used the same amount when it was just sitting idle vs when I was switching through pages.
+After checking our site's memory useage I checked the security of our site. I am running it from a live server on Visual Studio Code as I can not deploy it on github. So the site is not using HTTPS.
+Although I do know that our website uses bootstrap and google fonts, both of those use https meaning that they request resources using encrypted connections.
+Both of the external scripts use https as well so they would also be requesting resources using encrypted connections.
+After that I checked the console for any errors that may pop up when loading the website. When I reload the website with the console open I get two errors stating that there are two images missing.
+Other than the missing images, I don't see any other errors in the console or network tabs in DevTools.
+
+Website Audit:
+
+The first thing I am going to look for in this website audit is if all of the nav bar links work properly.
+All of the navigation bar links work perfectly except the required courses one in the program info dropdown.
+The second thing I am going to check is if all of the images that were added to the site load properly. 
+There have only been two images added to the site so far. Those are the logo in the top left corner of the site and the hair salon one on the home page. Both load perfectly
+The third thing I am going to check is the responsiveness. If I resize the window down to the size of a phone screen the navigation bar turns into a hamburger menu which when clicked brings up the navigation bar.
+Another thing that changes when you shrink the window is the images move towards the middle of the screen pushing the other content down, ensuring that everything fits well on the screen.
+The next thing I checking is the font readability. All of the font on our site is easily readable and is responsive with the size of the screen.
+After the font I checked to see if the external link to the CCC website works properly. Our link to the website is on our home page in the "start your journey" container. The link takes us to CCC's website as expected.
+Finally, the last thing I checked is if there were any javascript erros in the console. As I stated above the only errors in the console were the ones for the missing images.
+The only issues that I found that would need to be fixed are the misssing images and the required courses link not taking you to that part of the site.
