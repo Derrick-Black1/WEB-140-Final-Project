@@ -24,6 +24,8 @@ body {
     line-height: 1.7;
 }
 
+
+
 h1, h2, h3, h4 {
     font-family: 'Playfair Display', serif;
 }
@@ -42,6 +44,10 @@ img {
     font-size: 1.6rem;
     font-weight: 700;
     color: var(--white);
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .navbar-brand span {
@@ -417,3 +423,14 @@ h1, h2, h3 {
     display: inline-block;
     transition: transform 0.3s ease;
 }
+
+
+
+.college-logo {
+    height: 45px;
+    width: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+    object-fit: contain;
+}
+
